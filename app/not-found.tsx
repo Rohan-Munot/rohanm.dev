@@ -1,5 +1,4 @@
 import Link from "next/link";
-import ThemeToggle from "@/components/ui/theme-toggle";
 import BackButton from "@/components/ui/back-button";
 import Footer from "@/components/layout/footer";
 
@@ -9,7 +8,6 @@ const Page = () => {
       <div className="dashed-border-y flex w-full max-w-3xl flex-col gap-10 font-mono pb-2 sm:pb-3">
         <div className="p-4 dashed-border-x mt-2 sm:mt-3 flex items-center justify-between">
           <BackButton />
-          <ThemeToggle />
         </div>
 
         <div className="p-4 dashed-border-x mb-2 sm:mb-3">
