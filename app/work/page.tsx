@@ -3,6 +3,7 @@ import experienceData from "@/data/experience.json";
 import ExperienceCard from "@/components/experience/experience-card";
 import BackButton from "@/components/ui/back-button";
 import Footer from "@/components/layout/footer";
+import ThemeToggle from "@/components/ui/theme-toggle";
 
 export const metadata: Metadata = {
   title: "Work",
@@ -14,8 +15,9 @@ const WorkPage = () => {
   return (
     <main className="min-h-screen flex justify-center relative mx-2">
       <div className="dashed-border-y flex w-full max-w-3xl flex-col gap-8 font-mono">
-        <div className="p-4 dashed-border-x mt-2 sm:mt-3 flex items-center justify-between">
+        <div className="p-0 dashed-border-x mt-2 sm:mt-3 flex items-center justify-between">
           <BackButton />
+          <ThemeToggle />
         </div>
 
         <div className="p-4 dashed-border-x">

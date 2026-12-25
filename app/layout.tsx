@@ -17,7 +17,7 @@ const ibmPlexMono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://rohanm.dev"),
+  metadataBase: new URL("https://www.rohanm.dev"),
   title: {
     default: "Rohan Munot | Frontend Developer",
     template: "%s | Rohan Munot",
@@ -28,8 +28,8 @@ export const metadata: Metadata = {
     title: "Rohan Munot | Frontend Developer",
     description:
       "Frontend developer based in India. Building performant, animated web experiences with React, Next.js, and TypeScript.",
-    url: "https://rohanm.dev",
-    siteName: "rohanm.dev",
+    url: "https://www.rohanm.dev",
+    siteName: "www.rohanm.dev",
     locale: "en_US",
     type: "website",
   },
@@ -63,7 +63,7 @@ export default function RootLayout({
       >
         <ThemeProvider
           attribute="class"
-          defaultTheme="dark"
+          defaultTheme="light"
           enableSystem
           disableTransitionOnChange
         >

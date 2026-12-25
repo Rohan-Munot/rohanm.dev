@@ -16,7 +16,7 @@ const BackButton = ({ className }: BackButtonProps) => {
     <Button
       type="button"
       onClick={() => router.back()}
-      className={cn("w-max text-sm text-muted-foreground", className)}
+      className={cn("w-max text-sm text-muted-foreground px-4", className)}
     >
       <ArrowLeftIcon className="size-4" />
       <span>Back</span>

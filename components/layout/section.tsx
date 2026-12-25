@@ -16,20 +16,20 @@ const Section = ({ label, link, children, className, linkLabel = 'All' }: Sectio
     <div className={cn("p-4 dashed-border-x", className)}>
       <div className="flex flex-col gap-2">
         {(label || link) && (
-        <div className="flex justify-between text-xs font-medium text-muted-foreground">
-          <span>
-            {label}
-          </span>
-          {link && (
-            <Link
-              href={link}
-              className="flex items-center justify-center gap-1 "
+          <div className="flex justify-between text-xs font-medium text-muted-foreground">
+            <h2>
+              {label}
+            </h2>
+            {link && (
+              <Link
+                href={link}
+                className="flex items-center justify-center gap-1 "
               >
                 {linkLabel}
-            <ArrowBendDoubleUpRightIcon  className="size-3.5 text-foreground" />
-            </Link>
-          )}
-        </div>
+                <ArrowBendDoubleUpRightIcon className="size-3.5 text-foreground" />
+              </Link>
+            )}
+          </div>
         )}
         {children}
       </div>

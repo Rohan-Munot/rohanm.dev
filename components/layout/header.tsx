@@ -7,14 +7,14 @@ const Header = () => {
     <header
       className="w-full flex dashed-border-x mt-2 sm:mt-3 backdrop-blur-lg bg-background/70"
     >
-      <div className="flex flex-1 gap-4 justify-between items-center">
-        <div className="flex flex-col">
+      <div className="flex flex-1 gap-4 justify-end items-center">
+        {/* <div className="flex-col">
           <h1
             className="font-medium leading-none font-mono whitespace-nowrap"
           >
             Rohan Munot
           </h1>
-        </div>
+        </div> */}
 
         <div className="flex flex-col items-end justify-between">
           <ThemeToggle />

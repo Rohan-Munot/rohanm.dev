@@ -3,11 +3,11 @@ import { MetadataRoute } from "next";
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
-      url: "https://rohanm.dev",
+      url: "https://www.rohanm.dev",
       lastModified: new Date("2026-05-30"),
     },
     {
-      url: "https://rohanm.dev/work",
+      url: "https://www.rohanm.dev/work",
       lastModified: new Date("2026-05-30"),
     },
   ];

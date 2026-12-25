@@ -22,7 +22,7 @@ const ThemeToggle = () => {
     return (
       <Button
         aria-label="Toggle Theme"
-        className="items-start rounded-md p-1 hover:bg-zinc-400/30 [&_svg]:size-4"
+        className="items-start p-1 hover:bg-zinc-400/30 [&_svg]:size-4"
       >
         <div className="size-4" />
       </Button>
@@ -34,7 +34,7 @@ const ThemeToggle = () => {
       ref={buttonRef}
       onClick={toggleTheme}
       aria-label="Toggle Theme"
-      className="items-start rounded-md p-1 hover:bg-muted hover:border-secondary-foreground/30 border border-transparent transition ease-in-out [&_svg]:size-4.5 [&_svg]:text-foreground active:scale-90"
+      className="items-start p-1 hover:bg-muted hover:border-secondary-foreground/30 border border-transparent transition ease-in-out [&_svg]:size-4.5 [&_svg]:text-foreground"
     >
       <span className="relative inline-flex size-4.5 items-center justify-center">
         {resolvedTheme === "dark" ? <SunIcon /> : <MoonIcon />}

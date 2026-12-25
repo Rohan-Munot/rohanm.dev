@@ -18,7 +18,8 @@ const About = () => {
             ~
           </span>
           <span className="text-foreground">
-            I&apos;m <span className="text-[#ffd60a]">rohan</span>, a software engineer, who loves to figure out things, build stuff and get little details right.
+            I&apos;m{" "}
+            <span className="custom-dotted-underline font-semibold">rohan</span>, a software engineer, who loves to figure out things, build stuff and get little details right.
           </span>
         </div>
 
